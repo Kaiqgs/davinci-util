@@ -1,0 +1,17 @@
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# uv / venv
+.venv/
+
+# pyinstaller
+build/
+dist/
+
+# project media (don't track clips)
+in_video/*
+out_video/*
+!in_video/.gitkeep
+!out_video/.gitkeep
