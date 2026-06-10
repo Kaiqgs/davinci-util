@@ -1,0 +1,15 @@
+[Desktop Entry]
+# Template launcher. Install with:
+#   uv tool install .
+#   cp packaging/davinci-util.desktop ~/.local/share/applications/
+#   sed -i "s|Exec=davinci-util|Exec=$HOME/.local/bin/davinci-util|" ~/.local/share/applications/davinci-util.desktop
+#   update-desktop-database ~/.local/share/applications
+Type=Application
+Name=DaVinci Util
+GenericName=Video Pipeline
+Comment=DaVinci Resolve proxies, whisper subtitles, mp4 export, youtube audio
+Exec=davinci-util
+Icon=video-x-generic
+Terminal=false
+Categories=AudioVideo;Video;
+StartupWMClass=davinci-util

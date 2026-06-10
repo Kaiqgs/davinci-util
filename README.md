@@ -73,6 +73,19 @@ specific binary instead, set its path in **Settings → yt-dlp**.
 
 subsai's path is configured in **Settings** (default is the author's install path).
 
+## Install (app launcher)
+
+```bash
+uv tool install .                                  # davinci-util -> ~/.local/bin
+cp packaging/davinci-util.desktop ~/.local/share/applications/
+sed -i "s|Exec=davinci-util|Exec=$HOME/.local/bin/davinci-util|" \
+    ~/.local/share/applications/davinci-util.desktop
+update-desktop-database ~/.local/share/applications
+```
+
+"DaVinci Util" then shows in your app menu. yt-dlp is pulled into the tool's venv;
+ffmpeg + subsai stay system tools (the Health dock flags any missing).
+
 ## Run (development)
 
 ```bash
